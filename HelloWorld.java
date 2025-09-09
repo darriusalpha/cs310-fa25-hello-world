@@ -1,6 +1,6 @@
 /**
  *
- * @author Your Name
+ * @author kendarrius kidd
  */
 
 public class HelloWorld {
@@ -14,5 +14,13 @@ public class HelloWorld {
     private void f1() {
         // v1.0
     }
-
+  private void f2() {
+        // v2.0 third try under new git
+    }
+    private void f3() {
+        // v3.0 finsh part 5
+    }
+     private void f4() {
+        // v4.0 branch push
+    }
 }
